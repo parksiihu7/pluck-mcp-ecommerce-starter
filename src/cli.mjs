@@ -12,7 +12,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import process from 'node:process';
 
-import { createPluckClient, PREVIEW_TOOLS, PLUCK_BASE_URL } from './client.mjs';
+import { createPluckClient, PREVIEW_TOOLS, PLUCK_BASE_URL, summarizeX402 } from './client.mjs';
 import { buildTiktokLaunchKit, renderKitMarkdown, shortProductName, slugify } from './workflow.mjs';
 
 const USAGE = `pluck-kit — Pluck ecommerce / TikTok Shop starter (${PLUCK_BASE_URL})
@@ -34,6 +34,7 @@ Usage:
 
 Options:
   --compact        Print compact JSON instead of pretty JSON
+  --summary        For x402, print only the priced terms (network, amount, asset, payTo)
   --api-key <key>  Pluck Pro key (or set PLUCK_API_KEY) for paid endpoints
   -h, --help       This help text
 
@@ -51,6 +52,8 @@ function parseArgs(argv) {
       flags.help = true;
     } else if (arg === '--compact') {
       flags.compact = true;
+    } else if (arg === '--summary') {
+      flags.summary = true;
     } else if (arg === '--product') {
       flags.product = argv[++i];
     } else if (arg === '--audience') {
@@ -209,7 +212,14 @@ async function main() {
           return idx === -1 ? [pair, true] : [pair.slice(0, idx), pair.slice(idx + 1)];
         })
       );
-      return printJson(await client.x402Challenge(tool, params), flags);
+      const out = await client.x402Challenge(tool, params);
+      if (flags.summary) {
+        return printJson(
+          { status: out.status, paid: out.paid, terms: summarizeX402(out.requirements) },
+          flags
+        );
+      }
+      return printJson(out, flags);
     }
     case 'mcp': {
       const sub = positional[0] || 'tools';

@@ -61,6 +61,29 @@ export function decodePaymentRequired(header) {
   }
 }
 
+/**
+ * Condense an x402 v2 `payment-required` document into the few fields a caller needs
+ * to price and settle a call: network, atomic amount, USDC price, asset, payTo.
+ */
+export function summarizeX402(requirements) {
+  if (!requirements) return undefined;
+  const terms = requirements.accepts?.[0] || {};
+  const amountAtomic = terms.amount;
+  return {
+    x402Version: requirements.x402Version,
+    resource: requirements.resource?.url,
+    description: requirements.resource?.description,
+    scheme: terms.scheme,
+    network: terms.network,
+    amountAtomic,
+    priceUsd: amountAtomic ? Number(amountAtomic) / 1e6 : undefined,
+    asset: terms.asset,
+    payTo: terms.payTo,
+    maxTimeoutSeconds: terms.maxTimeoutSeconds,
+    facilitator: requirements.facilitator
+  };
+}
+
 /** Parse a Server-Sent-Events body from the MCP streamable-HTTP transport. */
 export function parseSse(text) {
   const events = [];

@@ -166,7 +166,7 @@ $ node src/cli.mjs x402 shopify-extract url=https://plucklive.com/for/matcha
 | `pluck-kit script <product>` | 3 opening hooks + timed 30s shot-by-shot script | `GET /api/v1/tiktok-script` |
 | `pluck-kit hooks <hook…>` | Score and rank up to 10 hooks, pick the winner | `POST /api/v1/score-hooks-batch` |
 | `pluck-kit kit <url>` | Full workflow → JSON + Markdown launch kit | all of the above |
-| `pluck-kit x402 <tool> k=v …` | Inspect the live 402 payment terms of a paid endpoint | `/api/x402/<tool>` |
+| `pluck-kit x402 <tool> k=v …` | Inspect the live 402 payment terms (add `--summary` for just network/amount/asset/payTo) | `/api/x402/<tool>` |
 | `pluck-kit mcp tools` | List the 16 MCP tools | `POST /api/mcp` |
 | `pluck-kit mcp call <tool> --args <json>` | Call an MCP tool and unwrap its JSON content | `POST /api/mcp` |
 
@@ -254,7 +254,7 @@ npm run samples
 ## Tests
 
 ```bash
-npm test          # 17 unit tests, no network (mocked fetch)
+npm test          # 18 unit tests, no network (mocked fetch)
 npm run test:live # 5 live smoke tests; hits plucklive.com (set PLUCK_LIVE=1)
 ```
 

@@ -6,7 +6,8 @@ import {
   decodePaymentRequired,
   parseSse,
   PluckApiError,
-  PREVIEW_TOOLS
+  PREVIEW_TOOLS,
+  summarizeX402
 } from '../src/client.mjs';
 import { shortProductName, slugify, renderKitMarkdown } from '../src/workflow.mjs';
 
@@ -97,9 +98,32 @@ test('a paid response (200) is returned as the result instead of a challenge', a
   assert.equal(out.result.title, 'paid result');
 });
 
-test('decodePaymentRequired tolerates garbage', () => {
+test('describePaymentRequired tolerates garbage', () => {
   assert.equal(decodePaymentRequired(undefined), undefined);
   assert.equal(decodePaymentRequired('not-base64-json'), undefined);
+});
+
+test('summarizeX402 condenses a challenge to price, network, asset and payTo', () => {
+  const summary = summarizeX402({
+    x402Version: 2,
+    resource: { url: 'https://plucklive.com/api/x402/shopify-extract', description: 'Shopify extract' },
+    accepts: [
+      {
+        scheme: 'exact',
+        network: 'eip155:8453',
+        amount: '5000',
+        asset: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913',
+        payTo: '0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228',
+        maxTimeoutSeconds: 300
+      }
+    ]
+  });
+
+  assert.equal(summary.priceUsd, 0.005);
+  assert.equal(summary.amountAtomic, '5000');
+  assert.equal(summary.network, 'eip155:8453');
+  assert.equal(summary.payTo, '0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228');
+  assert.equal(summarizeX402(undefined), undefined);
 });
 
 test('parseSse returns the last JSON-RPC message of an event stream', () => {
