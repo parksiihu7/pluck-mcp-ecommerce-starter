@@ -1,5 +1,7 @@
 # Pluck MCP + TikTok Shop starter
 
+[![CI](https://github.com/parksiihu7/pluck-mcp-ecommerce-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/parksiihu7/pluck-mcp-ecommerce-starter/actions/workflows/ci.yml)
+
 A clean, working starter kit for [Pluck](https://plucklive.com) — the ecommerce & TikTok Shop API built for autonomous agents.
 
 It gives you two things:
