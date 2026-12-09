@@ -1,0 +1,42 @@
+{
+  "name": "pluck-mcp-ecommerce-starter",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Open-source starter kit for Pluck: MCP setup for Claude Code / Cursor plus a runnable Node.js agent that turns any product URL into a TikTok Shop launch kit (product facts, SEO/GEO audit, hooks, 30s script).",
+  "type": "module",
+  "bin": {
+    "pluck-kit": "src/cli.mjs"
+  },
+  "main": "src/client.mjs",
+  "exports": {
+    ".": "./src/client.mjs",
+    "./workflow": "./src/workflow.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:live": "PLUCK_LIVE=1 node --test test/live.test.mjs",
+    "demo": "node src/cli.mjs kit https://plucklive.com/for/matcha",
+    "doctor": "node src/cli.mjs doctor",
+    "samples": "node scripts/capture-samples.mjs"
+  },
+  "keywords": [
+    "pluck",
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "base",
+    "usdc",
+    "tiktok-shop",
+    "ecommerce",
+    "ai-agents"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}

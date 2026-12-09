@@ -1,0 +1,28 @@
+{
+  "sourceUrl": "https://plucklive.com/for/matcha",
+  "title": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+  "brand": "Plucklive",
+  "priceUsd": 29,
+  "currency": "USD",
+  "variants": [
+    {
+      "id": "v-default",
+      "label": "Standard",
+      "priceCents": 2900,
+      "inStock": true
+    }
+  ],
+  "hostName": "Sora",
+  "hostVoice": "Aoede",
+  "spokenIntro": "Turn your matcha product page into a live tasting host in just sixty seconds with Pluck for Matcha.",
+  "cueChips": [
+    "How does it work?",
+    "What platforms are supported?",
+    "Can I export videos?",
+    "Is setup fast?"
+  ],
+  "verifiedFacts": [
+    "Turn your matcha product page into a live tasting host in 60 seconds.",
+    "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+  ]
+}

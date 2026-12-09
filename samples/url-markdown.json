@@ -1,0 +1,69 @@
+{
+  "url": "https://plucklive.com/for/matcha",
+  "title": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+  "description": "Turn your matcha product page into a live tasting host in 60 seconds. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+  "canonical": "https://plucklive.com/for/matcha",
+  "price": null,
+  "currency": null,
+  "headings": [
+    "# Turn your matcha product page into a live tasting host in 60 seconds",
+    "## Top shopper questions answered live for Matcha & Ceremonial Tea",
+    "## Explore other ecommerce verticals"
+  ],
+  "markdown": "Pluck for Matcha & Ceremonial Tea \n \n# Turn your matcha product page into a live tasting host in 60 seconds\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Matcha & Ceremonial Tea\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show the powder color \n First harvest ceremonial? How many cups per tin? Good for iced oat lattes? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Skincare & Serums Supplements & Nutrition Specialty Coffee & Gear Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+  "links": [
+    {
+      "text": "Launch Pro Host ($5 once)",
+      "href": "https://plucklive.com/api/billing/instant?plan=pass"
+    },
+    {
+      "text": "Start Free in Studio",
+      "href": "https://plucklive.com/studio"
+    },
+    {
+      "text": "Watch Live Demo",
+      "href": "https://plucklive.com/"
+    },
+    {
+      "text": "Skincare & Serums",
+      "href": "https://plucklive.com/for/skincare"
+    },
+    {
+      "text": "Supplements & Nutrition",
+      "href": "https://plucklive.com/for/supplements"
+    },
+    {
+      "text": "Specialty Coffee & Gear",
+      "href": "https://plucklive.com/for/coffee"
+    },
+    {
+      "text": "Beauty & Cosmetics",
+      "href": "https://plucklive.com/for/beauty"
+    },
+    {
+      "text": "Pet Care & Treats",
+      "href": "https://plucklive.com/for/pet-care"
+    },
+    {
+      "text": "Kitchenware & Cookware",
+      "href": "https://plucklive.com/for/kitchenware"
+    },
+    {
+      "text": "Fitness & Recovery Gear",
+      "href": "https://plucklive.com/for/fitness-gear"
+    },
+    {
+      "text": "Jewelry & Everyday Gold",
+      "href": "https://plucklive.com/for/jewelry"
+    }
+  ],
+  "jsonLdTypes": [
+    "SoftwareApplication",
+    "Offer",
+    "FAQPage",
+    "Question",
+    "Answer"
+  ],
+  "wordCount": 143,
+  "latencyMs": 17
+}

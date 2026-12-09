@@ -1,0 +1,34 @@
+{
+  "product": "Ceremonial Uji Matcha",
+  "hooks": [
+    "If your matcha looks like pea soup, you are drinking algae.",
+    "Stop paying seven dollars for chalky cafe matcha."
+  ],
+  "shots": [
+    {
+      "time": "0:00-0:03",
+      "visual": "Close-up macro shot of vibrant neon green Uji matcha powder sifting into a traditional bamboo bowl.",
+      "spoken": "If your matcha looks yellow or brown, you bought culinary grade. This is ceremonial Uji.",
+      "caption": "BRIGHT NEON GREEN = CEREMONIAL GRADE"
+    },
+    {
+      "time": "0:03-0:10",
+      "visual": "Whisking brisk M shape motion with chasen, rich microfoam forming instantly.",
+      "spoken": "Watch how easily it froths with zero clumps. No electric frother needed.",
+      "caption": "Zero clumps. Instant microfoam."
+    },
+    {
+      "time": "0:10-0:20",
+      "visual": "Pouring oat milk over the vibrant green matcha layer in a clear glass with ice.",
+      "spoken": "Zero bitterness. You get natural sweet umami notes instead of tasting like grass.",
+      "caption": "Tastes sweet and nutty. Zero bitterness."
+    },
+    {
+      "time": "0:20-0:30",
+      "visual": "Taking a sip, smiling, and pointing at the orange TikTok Shop cart pin on screen.",
+      "spoken": "It is cheaper per serving than one Starbucks trip. Grab the ceremonial tin below.",
+      "caption": "Cheaper than cafe matcha"
+    }
+  ],
+  "cta": "Tap the orange shopping cart below to get your Uji ceremonial matcha before we sell out."
+}

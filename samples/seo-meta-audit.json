@@ -1,0 +1,34 @@
+{
+  "url": "https://plucklive.com/for/matcha",
+  "seoGeoScore": 86,
+  "grade": "B",
+  "title": {
+    "text": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+    "length": 67,
+    "ok": true
+  },
+  "description": {
+    "text": "Turn your matcha product page into a live tasting host in 60 seconds. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+    "length": 176,
+    "ok": false
+  },
+  "canonical": "https://plucklive.com/for/matcha",
+  "h1Count": 1,
+  "hasViewport": true,
+  "hasOpenGraph": true,
+  "hasTwitterCard": true,
+  "jsonLdTypes": [
+    "SoftwareApplication",
+    "Offer",
+    "FAQPage",
+    "Question",
+    "Answer"
+  ],
+  "hasLlmsTxt": true,
+  "robotsTxtFound": true,
+  "aiCrawlersBlocked": [],
+  "fixes": [
+    "Set meta description to 90-170 chars (currently 176)."
+  ],
+  "latencyMs": 31
+}

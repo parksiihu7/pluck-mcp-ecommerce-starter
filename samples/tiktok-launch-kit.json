@@ -1,0 +1,190 @@
+{
+  "generatedAt": "2026-12-09T07:55:04.184Z",
+  "sourceUrl": "https://plucklive.com/for/matcha",
+  "audience": "matcha drinkers",
+  "product": {
+    "sourceUrl": "https://plucklive.com/for/matcha",
+    "title": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+    "brand": "Plucklive",
+    "priceUsd": 29,
+    "currency": "USD",
+    "description": "Turn your matcha product page into a live tasting host in 60 seconds. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+    "imageUrl": "https://plucklive.com/og.png",
+    "variants": [
+      {
+        "id": "v-default",
+        "label": "Standard",
+        "priceCents": 2900,
+        "inStock": true
+      }
+    ],
+    "facts": [
+      "Turn your matcha product page into a live tasting host in 60 seconds.",
+      "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+    ]
+  },
+  "store": {
+    "url": "https://plucklive.com/for/matcha",
+    "hostname": "plucklive.com",
+    "platform": "Custom / Unknown",
+    "payments": [],
+    "pixelsAndAnalytics": [],
+    "marketingAndCommerceApps": [],
+    "hasLiveShoppingWidget": false,
+    "currency": null,
+    "title": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+    "latencyMs": 14
+  },
+  "seo": {
+    "url": "https://plucklive.com/for/matcha",
+    "seoGeoScore": 86,
+    "grade": "B",
+    "title": {
+      "text": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+      "length": 67,
+      "ok": true
+    },
+    "description": {
+      "text": "Turn your matcha product page into a live tasting host in 60 seconds. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+      "length": 176,
+      "ok": false
+    },
+    "canonical": "https://plucklive.com/for/matcha",
+    "h1Count": 1,
+    "hasViewport": true,
+    "hasOpenGraph": true,
+    "hasTwitterCard": true,
+    "jsonLdTypes": [
+      "SoftwareApplication",
+      "Offer",
+      "FAQPage",
+      "Question",
+      "Answer"
+    ],
+    "hasLlmsTxt": true,
+    "robotsTxtFound": true,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+      "Set meta description to 90-170 chars (currently 176)."
+    ],
+    "latencyMs": 93
+  },
+  "host": {
+    "sourceUrl": "https://plucklive.com/for/matcha",
+    "title": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+    "brand": "Plucklive",
+    "priceUsd": 29,
+    "currency": "USD",
+    "variants": [
+      {
+        "id": "v-default",
+        "label": "Standard",
+        "priceCents": 2900,
+        "inStock": true
+      }
+    ],
+    "hostName": "Aria",
+    "hostVoice": "Kore",
+    "spokenIntro": "Turn your matcha product page into a live tasting host in sixty seconds with our AI tool.",
+    "cueChips": [
+      "How fast?",
+      "Which platforms?",
+      "What is exported?",
+      "Is setup hard?"
+    ],
+    "verifiedFacts": [
+      "Turn your matcha product page into a live tasting host in 60 seconds.",
+      "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+    ]
+  },
+  "script": {
+    "product": "Pluck for Matcha & Ceremonial Tea",
+    "hooks": [
+      "Stop wasting money on clumped matcha that tastes like grass.",
+      "Watch this dissolve in cold water with zero clumps in five seconds."
+    ],
+    "shots": [
+      {
+        "time": "0:00-0:03",
+        "visual": "Extreme close up of bright green ceremonial matcha powder instantly dissolving in water with a single whisk.",
+        "spoken": "If your matcha leaves a powdery sludge at the bottom of your glass, you are using the wrong brand.",
+        "caption": "ZERO CLUMPS"
+      },
+      {
+        "time": "0:03-0:10",
+        "visual": "Pouring frothy vibrant green matcha over a clear glass filled with ice and oat milk.",
+        "spoken": "This is Pluck Ceremonial Matcha. It is stone ground in Japan, which means it is naturally sweet and never bitter.",
+        "caption": "Stoneground in Japan"
+      },
+      {
+        "time": "0:10-0:20",
+        "visual": "Zooming in on the ingredient label showing only pure green tea leaves with no added sugar.",
+        "spoken": "Most grocery store matcha is loaded with fillers or tastes like lawn clippings. Pluck is pure shade grown green tea. Look at that color.",
+        "caption": "100% Pure Matcha"
+      },
+      {
+        "time": "0:20-0:30",
+        "visual": "Taking a sip, smiling at the camera, and pointing down to the orange TikTok shop cart.",
+        "spoken": "You get cafe quality ceremonial grade at home for a fraction of the price. Grab yours before it sells out again.",
+        "caption": "Get yours below"
+      }
+    ],
+    "cta": "Tap the orange shopping cart below to get Pluck Ceremonial Matcha today."
+  },
+  "hooks": {
+    "winner": {
+      "index": 1,
+      "hook": "Watch this dissolve in cold water with zero clumps in five seconds.",
+      "score": 2.03,
+      "verdict": "strong"
+    },
+    "ranked": [
+      {
+        "index": 1,
+        "hook": "Watch this dissolve in cold water with zero clumps in five seconds.",
+        "score": 2.03,
+        "verdict": "strong"
+      },
+      {
+        "index": 0,
+        "hook": "Stop wasting money on clumped matcha that tastes like grass.",
+        "score": 1.89,
+        "verdict": "strong"
+      }
+    ],
+    "engine": "gemini-decision-1",
+    "latencyMs": 150
+  },
+  "steps": [
+    {
+      "step": "shopify-extract",
+      "status": "ok",
+      "latencyMs": 186
+    },
+    {
+      "step": "store-tech-stack",
+      "status": "ok",
+      "latencyMs": 141
+    },
+    {
+      "step": "seo-meta-audit",
+      "status": "ok",
+      "latencyMs": 191
+    },
+    {
+      "step": "product-pack",
+      "status": "ok",
+      "latencyMs": 2131
+    },
+    {
+      "step": "tiktok-script",
+      "status": "ok",
+      "latencyMs": 2085
+    },
+    {
+      "step": "score-hooks-batch",
+      "status": "ok",
+      "latencyMs": 251
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "capturedAt": "2026-12-09T07:54:59.732Z",
+  "baseUrl": "https://plucklive.com",
+  "captures": [
+    {
+      "file": "shopify-extract.json",
+      "endpoint": "GET /api/v1/shopify-extract",
+      "command": "node src/cli.mjs extract https://plucklive.com/for/matcha",
+      "latencyMs": 251
+    },
+    {
+      "file": "url-markdown.json",
+      "endpoint": "GET /api/v1/url-markdown",
+      "command": "node src/cli.mjs markdown https://plucklive.com/for/matcha",
+      "latencyMs": 125
+    },
+    {
+      "file": "store-tech-stack.json",
+      "endpoint": "GET /api/v1/store-tech-stack",
+      "command": "node src/cli.mjs stack https://plucklive.com/for/matcha",
+      "latencyMs": 209
+    },
+    {
+      "file": "seo-meta-audit.json",
+      "endpoint": "GET /api/v1/seo-meta-audit",
+      "command": "node src/cli.mjs audit https://plucklive.com/for/matcha",
+      "latencyMs": 128
+    },
+    {
+      "file": "product-pack.json",
+      "endpoint": "GET /api/v1/product-pack",
+      "command": "node src/cli.mjs host https://plucklive.com/for/matcha",
+      "latencyMs": 1023
+    },
+    {
+      "file": "tiktok-script.json",
+      "endpoint": "GET /api/v1/tiktok-script",
+      "command": "node src/cli.mjs script \"Ceremonial Uji Matcha\" --audience \"matcha drinkers\"",
+      "latencyMs": 1982
+    },
+    {
+      "file": "score-hooks-batch.json",
+      "endpoint": "POST /api/v1/score-hooks-batch",
+      "command": "node src/cli.mjs hooks \"Stop buying bitter brown matcha\" \"This $34 matcha replaced my $7 latte\" --product \"Uji Matcha\"",
+      "latencyMs": 328
+    },
+    {
+      "file": "x402-challenge.json",
+      "endpoint": "GET /api/x402/shopify-extract (unpaid → 402)",
+      "command": "node src/cli.mjs x402 shopify-extract url=https://plucklive.com/for/matcha",
+      "latencyMs": 107
+    },
+    {
+      "file": "mcp-tools-list.json",
+      "endpoint": "POST /api/mcp (tools/list)",
+      "command": "node src/cli.mjs mcp tools",
+      "latencyMs": 107
+    },
+    {
+      "file": "tiktok-launch-kit.json",
+      "endpoint": "full workflow",
+      "command": "node src/cli.mjs kit https://plucklive.com/for/matcha",
+      "latencyMs": 4985
+    }
+  ],
+  "summary": {
+    "product": "Pluck for Matcha & Ceremonial Tea | Interactive AI TikTok Shop Host",
+    "priceUsd": 29,
+    "seoGeoScore": 86,
+    "winningHook": {
+      "index": 1,
+      "hook": "Watch this dissolve in cold water with zero clumps in five seconds.",
+      "score": 2.03,
+      "verdict": "strong"
+    },
+    "steps": [
+      {
+        "step": "shopify-extract",
+        "status": "ok",
+        "latencyMs": 186
+      },
+      {
+        "step": "store-tech-stack",
+        "status": "ok",
+        "latencyMs": 141
+      },
+      {
+        "step": "seo-meta-audit",
+        "status": "ok",
+        "latencyMs": 191
+      },
+      {
+        "step": "product-pack",
+        "status": "ok",
+        "latencyMs": 2131
+      },
+      {
+        "step": "tiktok-script",
+        "status": "ok",
+        "latencyMs": 2085
+      },
+      {
+        "step": "score-hooks-batch",
+        "status": "ok",
+        "latencyMs": 251
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "productTitle": "",
+  "totalScored": 2,
+  "winner": {
+    "index": 1,
+    "hook": "This $34 matcha replaced my $7 latte",
+    "score": 2.23,
+    "verdict": "strong"
+  },
+  "ranked": [
+    {
+      "index": 1,
+      "hook": "This $34 matcha replaced my $7 latte",
+      "score": 2.23,
+      "verdict": "strong"
+    },
+    {
+      "index": 0,
+      "hook": "Stop buying bitter brown matcha",
+      "score": 1.67,
+      "verdict": "strong"
+    }
+  ],
+  "engine": "gemini-decision-1",
+  "latencyMs": 216
+}

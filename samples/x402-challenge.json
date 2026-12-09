@@ -1,0 +1,137 @@
+{
+  "status": 402,
+  "paid": false,
+  "requirements": {
+    "x402Version": 2,
+    "error": "Payment Required via x402 v2 (Base USDC) or pass x-pluck-key header.",
+    "resource": {
+      "url": "https://plucklive.com/api/x402/shopify-extract?url=https%3A%2F%2Fplucklive.com%2Ffor%2Fmatcha",
+      "method": "GET",
+      "description": "Deterministic structured Shopify & ecommerce product extractor: price, currency, variants, stock, images, facts ($0.005 Base USDC)",
+      "mimeType": "application/json",
+      "tags": [
+        "Ecommerce",
+        "Shopify",
+        "Scraper",
+        "Data"
+      ],
+      "serviceName": "Pluck"
+    },
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "amount": "5000",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+        "maxTimeoutSeconds": 300,
+        "extra": {
+          "name": "USD Coin",
+          "version": "2"
+        }
+      }
+    ],
+    "extensions": {
+      "bazaar": {
+        "info": {
+          "input": {
+            "type": "http",
+            "method": "GET",
+            "queryParams": {
+              "url": "https://plucklive.com/for/skincare"
+            }
+          },
+          "output": {
+            "type": "json",
+            "example": {
+              "sourceUrl": "https://plucklive.com/for/skincare",
+              "title": "Product Title",
+              "brand": "Brand",
+              "priceUsd": 34,
+              "currency": "USD",
+              "variants": [],
+              "facts": [
+                "Ships in 24h"
+              ]
+            }
+          }
+        },
+        "schema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "required": [
+            "input"
+          ],
+          "properties": {
+            "input": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "http"
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "GET"
+                  ]
+                },
+                "queryParams": {
+                  "type": "object",
+                  "properties": {
+                    "url": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "method"
+              ]
+            },
+            "output": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "json"
+                },
+                "example": {
+                  "type": "object",
+                  "properties": {
+                    "sourceUrl": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "brand": {
+                      "type": "string"
+                    },
+                    "priceUsd": {
+                      "type": "number"
+                    },
+                    "currency": {
+                      "type": "string"
+                    },
+                    "variants": {
+                      "type": "array"
+                    },
+                    "facts": {
+                      "type": "array"
+                    }
+                  }
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "note": "Returned by the live endpoint without payment. To settle it, pay the x402 v2 requirements on Base and retry with the PAYMENT-SIGNATURE header (or send a Pluck Pro x-pluck-key)."
+}
